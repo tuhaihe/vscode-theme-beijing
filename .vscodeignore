@@ -1,0 +1,8 @@
+.vscode/**
+.gitignore
+.vscodeignore
+LICENSE
+README.md
+CHANGELOG.md
+**/*.map
+vsc-extension-quickstart.md

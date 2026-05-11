@@ -1,0 +1,87 @@
+{
+  "name": "Beijing Theme Light",
+  "type": "light",
+  "colors": {
+    // --- Core Background & Text ---
+    "editor.background": "#FDFDF8",
+    "editor.foreground": "#2C3E50",
+    "editorCursor.foreground": "#A52A2A",
+    // --- Selection & Highlight ---
+    "editor.selectionBackground": "#F0E68C88",
+    "editor.lineHighlightBackground": "#00000005",
+    // --- Buttons & Inputs ---
+    "button.background": "#A52A2A",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#8B1A1A",
+    "button.secondaryBackground": "#E0E0D0",
+    "button.secondaryForeground": "#2C3E50",
+    "button.secondaryHoverBackground": "#D0D0C0",
+    "input.background": "#FFFFFF",
+    "input.border": "#E0E0D0",
+    // --- UI Navigation ---
+    "sideBar.background": "#F8F8F3",
+    "sideBar.border": "#E0E0D0",
+    "statusBar.background": "#A52A2A",
+    "statusBar.foreground": "#FFFFFF",
+    // --- Tabs ---
+    "tab.activeBackground": "#FDFDF8",
+    "tab.activeForeground": "#A52A2A",
+    "tab.activeBorder": "#A52A2A",
+    "tab.inactiveBackground": "#F0F0E0",
+    // --- Activity Bar & Badges ---
+    "activityBar.background": "#F8F8F3",
+    "activityBar.foreground": "#A52A2A",
+    "activityBar.border": "#E0E0D0",
+    "activityBarBadge.background": "#A52A2A",
+    "activityBarBadge.foreground": "#FFFFFF",
+    // --- Icons & Misc ---
+    "icon.foreground": "#A52A2A",
+    "progressBar.background": "#A52A2A"
+  },
+  "tokenColors": [
+    {
+      "name": "Keywords",
+      "scope": [
+        "keyword",
+        "storage.type",
+        "storage.modifier"
+      ],
+      "settings": {
+        "foreground": "#A52A2A",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Functions",
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#8E6D3F"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": "string",
+      "settings": {
+        "foreground": "#2E7D32"
+      }
+    },
+    {
+      "name": "Comments",
+      "scope": "comment",
+      "settings": {
+        "foreground": "#9E9E9E",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Numbers",
+      "scope": "constant.numeric",
+      "settings": {
+        "foreground": "#AF891B"
+      }
+    }
+  ]
+}

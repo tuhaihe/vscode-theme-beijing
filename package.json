@@ -1,0 +1,31 @@
+{
+  "name": "beijing-theme",
+  "displayName": "Beijing Theme",
+  "description": "A VS Code theme inspired by the colors of Beijing, featuring Forbidden City Red and Imperial Gold.",
+  "version": "0.0.1",
+  "publisher": "tuhaihe",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Beijing Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/beijing-theme-color-theme.json"
+      },
+      {
+        "label": "Beijing Theme Light",
+        "uiTheme": "vs",
+        "path": "./themes/beijing-theme-light-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tuhaihe/vscode-theme-beijing"
+  }
+}
